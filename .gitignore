@@ -1,0 +1,28 @@
+# Ignorar entorno virtual
+venv/
+.env
+.env.*
+*.env
+
+# Archivos de configuración sensibles
+*.key
+*.pem
+*.p12
+*.crt
+*.cert
+
+# Archivos de caché o temporales
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.bak
+*.swp
+temp/
+outputs/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

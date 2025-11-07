@@ -1,0 +1,21 @@
+# Procesamiento de audio
+pydub==0.25.1
+
+# Transcripción precisa
+openai-whisper==20231117
+torch>=2.2.0
+torchaudio>=2.2.0
+numpy>=1.24.3
+
+# Traducción
+googletrans==4.0.0-rc1
+
+# Text-to-Speech
+gTTS==2.3.2
+edge-tts==6.1.0
+
+# Reconocimiento de voz adicional
+SpeechRecognition==3.10.0
+
+# Utilidades
+tqdm==4.65.0
